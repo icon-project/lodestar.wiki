@@ -20,6 +20,7 @@ Returns proof data of BeaconState.latest_execution_payload_header.receipt_root a
 Refer chainSafe/lodestar [Generate a secret key](https://chainsafe.github.io/lodestar/usage/beacon-management/#generate-a-secret-key)
 
 ## Configure docker-compose.yml
+[https://github.com/icon-project/lodestar/blob/icon/docker-compose.yml](https://github.com/icon-project/lodestar/blob/icon/docker-compose.yml)
 ``` yml
   geth_docker:
     image: ethereum/client-go:stable
