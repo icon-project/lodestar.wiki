@@ -41,7 +41,7 @@ Refer chainSafe/lodestar [Generate a secret key](https://chainsafe.github.io/lod
       - "./jwtsecret:/data/jwtsecret"
     env_file: lodestar_env
     network_mode: host
-    command: beacon --dataDir /data --rest --execution.urls http://127.0.0.1:8551 --rest.address 0.0.0.0 --metrics --logFile /logs/beacon.log --logFileLevel debug --logFileDailyRotate 5 --checkpointSyncUrl https://beaconstate-sepolia.chainsafe.io --jwt-secret /data/jwtsecret --rest.namespace *
+    command: beacon --dataDir /data --rest --execution.urls http://127.0.0.1:8551 --rest.address 0.0.0.0 --metrics --logFile /logs/beacon.log --logFileLevel debug --logFileDailyRotate 5 --jwt-secret /data/jwtsecret --rest.namespace *
 ```
 ### geth_docker
 
@@ -53,13 +53,16 @@ Refer chainSafe/lodestar [Generate a secret key](https://chainsafe.github.io/lod
 * `--sepolia` in `command`
 
 ### beacon_node
-
 #### Secret key
 * `- "./jwtsecret:/data/jwtsecret"` in `volumes`
 * `--jwt-secret /data/jwtsecret` in `command`
 
 #### env_file
 `env_file: lodestar_env`
+
+#### Checkpoint sync
+* If you want to sync with checkpoint, add `--checkpointSyncUrl https://beaconstate-sepolia.chainsafe.io` to command
+> _**CAUTION : Do not use `--checkpointSyncUrl` with a running node**_
 
 ## Configure lodestar environment
 copy env file and modify LODESTAR_NETWORK
