@@ -61,7 +61,7 @@ Refer chainSafe/lodestar [Generate a secret key](https://chainsafe.github.io/lod
 `env_file: lodestar_env`
 
 #### Checkpoint sync
-* If you want to sync with checkpoint, add `--checkpointSyncUrl https://beaconstate-sepolia.chainsafe.io` to command
+* If you want to sync with checkpoint, add `--checkpointSyncUrl https://beaconstate-sepolia.chainsafe.io` to `command`
 > _**CAUTION : Do not use `--checkpointSyncUrl` with a running node**_
 
 ## Configure lodestar environment
