@@ -4,7 +4,7 @@ This repository is forked from [ChainSafe/lodestar](https://github.com/ChainSafe
 # Added features
 ## RPC APIs
 ### /eth/v0/beacon/icon/proof/state/{stated_id}?gindex={gindex}
-Returns proof data of BeaconState + `gindex` at `state_id`. Refer to [gindex](https://ethereum.org/en/developers/docs/data-structures-and-encoding/ssz/#generalized-indices)
+Returns proof data of BeaconState + `gindex` at `state_id`. Refer to [gindex](https://github.com/icon-project/lodestar/wiki/GENERALIZED-INDICES)
 
 ### /eth/v0/beacon/icon/proof/state/receiptsRoot/{slot}
 Returns proof data of BeaconState.latest_execution_payload_header.receipt_root at given `slot`. Proof data format is [TreeOffsetsProof](https://github.com/protolambda/eth-merkle-trees/blob/master/tree_offsets.md)
